@@ -1,8 +1,10 @@
-# CSE298 - Foundations of Robotics - Summer 2022 - Homework 2
+# CSE260 - Foundations of Robotics - Summer 2023
+
+# Homework 2a
 
 # Image Processing
 
-**Due Date: 7/19/2022 EOD**
+**Due Date: 8/8/2023 EOD**
 
 ## Assignment
 
