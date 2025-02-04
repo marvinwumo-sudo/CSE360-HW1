@@ -1,10 +1,10 @@
-# CSE260 - Foundations of Robotics - Summer 2023
+# CSE360 - Intorduction to Mobile Robotics - Spring 2025
 
-# Homework 2a
+# Homework 1
 
 # Image Processing
 
-**Due Date: 8/8/2023 EOD**
+**Due Date: 2/11/2025 EOD**
 
 ## Assignment
 
