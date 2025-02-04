@@ -78,15 +78,15 @@ Do this for each egg, and save the corresponding thresholded images as `blue-thr
 
 The process of working on assignments will proceed as follows:
 
-1. Fork the relevant repository into your CSE 260 group namespace. [Instructions](https://docs.gitlab.com/ee/workflow/forking_workflow.html#creating-a-fork)
+1. Fork the relevant repository into your CSE 360 group namespace. [Instructions](https://docs.gitlab.com/ee/workflow/forking_workflow.html#creating-a-fork)
 
 2. Clone your newly forked repository to your computer. Your repository should be hosted at 
 ```
-https://gitlab.com/<your user name>-cse260/<assignment name>
+https://gitlab.com/<your user name>-cse360/<assignment name>
 ```
 You can use the following git command with the appropriate values substituted to customize it for you:
 ```
-git clone https://gitlab.com/<your user name>-cse260/<assignment name>
+git clone https://gitlab.com/<your user name>-cse360/<assignment name>
 ```
 [Instructions](https://docs.gitlab.com/ee/gitlab-basics/start-using-git.html#clone-a-repository) 
 
