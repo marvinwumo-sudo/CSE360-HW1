@@ -64,9 +64,9 @@ Now you can combine selecting a sub image and calculating an average to find the
 
 **Q5 What is the average red, green, and blue color for each egg? Report these values in `answers.md`**
 
-## EC Challenge: Threshold the image to isolate the eggs
+## Threshold the image to isolate the eggs
 
-This is an extra-credit challenge problem for those who want to test their skills. Use the above techniques (not a built-in Matlab function) to threshold the image loaded from disk to segment each egg from the rest of the image. 
+Use the above techniques (not a built-in Matlab function) to threshold the image loaded from disk to segment each egg from the rest of the image. 
 
 Use the average color you calcualted for each egg, and determine a color range within 5% of the calculated average value. For example, if your rgb value for the yellow egg was around `[237 208  112]`, then the range of colors you would accept would be between `[248 218 118]` and `[225 197 107]`. Make sure that no value is larger than 255. 
 
